@@ -42,308 +42,36 @@
       "source": "crossref-doi-suspect"
     },
     {
-      "key": "feamster2020:cacm:speed",
-      "field": "month",
-      "current": "dec",
-      "proposed": "nov",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "chu2018:iot:iotj",
-      "field": "year",
-      "current": "2018",
-      "proposed": "2019",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "chu2018:iot:iotj",
-      "field": "month",
-      "current": "nov",
-      "proposed": "feb",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "chen2017:walled:tp",
-      "field": "number",
-      "current": "7",
-      "proposed": "7-8",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "chen2017:walled:tp",
-      "field": "month",
-      "current": "oct",
-      "proposed": "aug",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "Tariq2013:wise",
-      "field": "month",
-      "current": "jan",
-      "proposed": "feb",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "tran2026quantifying",
+      "key": "pearce2018:augur:sp",
       "field": "booktitle",
-      "current": "ACM Internet Measurement Conference (IMC)",
-      "proposed": "Proceedings of the 2026 ACM Internet Measurement Conference",
+      "current": "IEEE Security and Privacy",
+      "proposed": "IEEE Security & Privacy",
       "kind": "warn",
       "source": "crossref"
     },
     {
-      "key": "tran2026quantifying",
+      "key": "liu2026flowwise",
+      "field": "booktitle",
+      "current": "17th ACM Symposium on Cloud Computing (SoCC)",
+      "proposed": "Proceedings of the 2026 ACM Symposium on Cloud Computing Volume 1",
+      "kind": "warn",
+      "source": "crossref"
+    },
+    {
+      "key": "liu2026flowwise",
       "field": "address",
-      "current": "Karlsruhe, Germany",
-      "proposed": "Karlsruhe Institute of Technology Karlsruhe Germany",
+      "current": "Singapore",
+      "proposed": "Singapore Singapore",
       "kind": "warn",
       "source": "crossref"
     },
     {
-      "key": "marques2026spatial",
+      "key": "anand2026measuring",
       "field": "booktitle",
-      "current": "ACM Internet Measurement Conference (IMC)",
-      "proposed": "Proceedings of the 2026 ACM Internet Measurement Conference",
+      "current": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "proposed": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
       "kind": "warn",
       "source": "crossref"
-    },
-    {
-      "key": "marques2026spatial",
-      "field": "address",
-      "current": "Karlsruhe, Germany",
-      "proposed": "Karlsruhe Institute of Technology Karlsruhe Germany",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "jiang2026cap",
-      "field": "booktitle",
-      "current": "ACM International Conference on Measurement and Modeling of Computer Systems (SIGMETRICS)",
-      "proposed": "Abstracts of the 2026 ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "jiang2026cap",
-      "field": "address",
-      "current": "Ann Arbor, MI",
-      "proposed": "Ann Arbor MI USA",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "jiang2026cap",
-      "field": "pages",
-      "current": "1--3",
-      "proposed": "138--140",
-      "kind": "warn",
-      "source": "crossref-doi-suspect"
-    },
-    {
-      "key": "shaowang2026algorithmic",
-      "field": "year",
-      "current": "2026",
-      "proposed": "2025",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "shaowang2026algorithmic",
-      "field": "month",
-      "current": "aug",
-      "proposed": "sep",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "hsu2026impact",
-      "field": "booktitle",
-      "current": "ACM SIGMETRICS",
-      "proposed": "Abstracts of the 2026 ACM SIGMETRICS International Conference on Measurement and Modeling of Computer Systems",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "hsu2026impact",
-      "field": "address",
-      "current": "Ann Arbor, MI",
-      "proposed": "Ann Arbor MI USA",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "hsu2026impact",
-      "field": "pages",
-      "current": "1--14",
-      "proposed": "210--212",
-      "kind": "warn",
-      "source": "crossref-doi-suspect"
-    },
-    {
-      "key": "wang2026beyondpii",
-      "field": "booktitle",
-      "current": "ACM CHI Conference on Human Factors in Computing Systems",
-      "proposed": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "wang2026beyondpii",
-      "field": "month",
-      "current": "April",
-      "proposed": "apr",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "wang2026beyondpii",
-      "field": "pages",
-      "current": "1--14",
-      "proposed": "1--17",
-      "kind": "warn",
-      "source": "crossref-doi-suspect"
-    },
-    {
-      "key": "benameur2026l4s",
-      "field": "booktitle",
-      "current": "Passive and Active Measurement Conference (PAM)",
-      "proposed": "Lecture Notes in Computer Science",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "benameur2026l4s",
-      "field": "pages",
-      "current": "1--14",
-      "proposed": "168--181",
-      "kind": "warn",
-      "source": "crossref-doi-suspect"
-    },
-    {
-      "key": "benameur2026l4s",
-      "field": "month",
-      "current": null,
-      "proposed": "mar",
-      "kind": "warn",
-      "source": "crossref-doi-suspect"
-    },
-    {
-      "key": "jiang2025jiti",
-      "field": "booktitle",
-      "current": "International Conference on emerging Networking EXperiments and Technologies (CoNEXT)",
-      "proposed": "Proceedings of the ACM on Networking",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "jiang2025jiti",
-      "field": "month",
-      "current": "dec",
-      "proposed": "nov",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "jiang2025jiti",
-      "field": "pages",
-      "current": "1--14",
-      "proposed": "1--24",
-      "kind": "warn",
-      "source": "crossref-doi-suspect"
-    },
-    {
-      "key": "wang2025understanding",
-      "field": "booktitle",
-      "current": "Conference on Computer-Supported Cooperative Work and Social Computing",
-      "proposed": "Proceedings of the ACM on Human-Computer Interaction",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "wang2025understanding",
-      "field": "pages",
-      "current": "1--14",
-      "proposed": "1--30",
-      "kind": "warn",
-      "source": "crossref-doi-suspect"
-    },
-    {
-      "key": "jiang2024netdiffusion",
-      "field": "booktitle",
-      "current": "ACM SIGMETRICS",
-      "proposed": "Proceedings of the ACM on Measurement and Analysis of Computing Systems",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "jiang2024netdiffusion",
-      "field": "month",
-      "current": "jun",
-      "proposed": "feb",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "jiang2024netdiffusion",
-      "field": "pages",
-      "current": "1--14",
-      "proposed": "1--32",
-      "kind": "warn",
-      "source": "crossref-doi-suspect"
-    },
-    {
-      "key": "brown2023augmenting",
-      "field": "booktitle",
-      "current": "SIGKDD Conference on Knowledge, Discovery, and Data Mining (KDD)",
-      "proposed": "Proceedings of the 29th ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "brown2023augmenting",
-      "field": "address",
-      "current": "Long Beach, CA",
-      "proposed": "Long Beach CA USA",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "brown2023augmenting",
-      "field": "pages",
-      "current": "1--12",
-      "proposed": "3750--3761",
-      "kind": "warn",
-      "source": "crossref-doi-suspect"
-    },
-    {
-      "key": "sharma2023estimating",
-      "field": "booktitle",
-      "current": "ACM SIGCOMM Internet Measurement Conference (IMC)",
-      "proposed": "Proceedings of the 2023 ACM on Internet Measurement Conference",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "sharma2023estimating",
-      "field": "address",
-      "current": "Montreal, Canada",
-      "proposed": "Montreal QC Canada",
-      "kind": "warn",
-      "source": "crossref"
-    },
-    {
-      "key": "sharma2023estimating",
-      "field": "pages",
-      "current": "1--12",
-      "proposed": "485--500",
-      "kind": "warn",
-      "source": "crossref-doi-suspect"
     }
   ]
 }
