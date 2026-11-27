@@ -8,7 +8,7 @@ Papers not yet auto-resolved. To add one, drop the PDF at the listed path (named
     - expected path: `pdf/2026/butt2026futuring.pdf`
 - **[38] `feamster:speech:2021`** — Who Will Control Speech Online? [Working Title]
     - expected path: `pdf/2021/feamster:speech:2021.pdf`
-- **[49] `hugon2026lofi`** — LoFi: Low-Cost Early Application Filter Based on Cached ML Decisions
+- **[50] `hugon2026lofi`** — LoFi: Low-Cost Early Application Filter Based on Cached ML Decisions
     - expected path: `pdf/2026/hugon2026lofi.pdf`
 - **[207] `tiwari2026discussion`** — A Discussion on Generative Preference Elicitation in Finance
     - expected path: `pdf/2026/tiwari2026discussion.pdf`

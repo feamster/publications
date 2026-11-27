@@ -846,8 +846,8 @@
     "authors": "Gupta, Ragini and Liu, Shinan and Zhang, Xinchen and Zhang, Ruixiao and Benkraouda, Hadjer and Hu, Xinyue and Cao, Phuong and Feamster, Nick and Nahrstedt, Klara",
     "venue": "22nd ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT)",
     "year": "2026",
-    "url": "https://arxiv.org/pdf/2503.03022v3",
-    "doi": null,
+    "url": "https://doi.org/10.1145/3830389",
+    "doi": "10.1145/3830389",
     "eprint": null,
     "bibtype": "inproceedings",
     "in_bib": true,
@@ -883,6 +883,26 @@
   {
     "n": 42,
     "category": "Conference Publications",
+    "key": "chu2025netssm",
+    "acceptance_rate": null,
+    "title": "NetSSM: Multi-Flow and State-Aware Network Trace Generation using State-Space Models",
+    "authors": "Andrew Chu and Xi Jiang and Shinan Liu and Arjun Nitin Bhagoji and Francesco Bronzino and Paul Schmitt and Nick Feamster",
+    "venue": "22nd ACM International Conference on emerging Networking EXperiments and Technologies (CoNEXT)",
+    "year": "2026",
+    "url": "https://doi.org/10.1145/3786289",
+    "doi": "10.1145/3786289",
+    "eprint": null,
+    "bibtype": "inproceedings",
+    "in_bib": true,
+    "status": "ok",
+    "source": "oa",
+    "pdf_path": "pdf/2025/chu2025netssm.pdf",
+    "sha256": "f6899a734aa80f2684623e593eb903dbc51ae56d19ce7d7dc4fc079783e9dbd4",
+    "pages": 24
+  },
+  {
+    "n": 43,
+    "category": "Conference Publications",
     "key": "liu2026flowwise",
     "acceptance_rate": null,
     "title": "FlowWise: Stateful Fast-Slow Model Serving for Streaming Traffic Intelligence",
@@ -904,7 +924,7 @@
     "oa_version": "submitted"
   },
   {
-    "n": 43,
+    "n": 44,
     "category": "Conference Publications",
     "key": "anand2026measuring",
     "acceptance_rate": null,
@@ -928,7 +948,7 @@
     "oa_version": "published"
   },
   {
-    "n": 44,
+    "n": 45,
     "category": "Conference Publications",
     "key": "tran2026quantifying",
     "acceptance_rate": null,
@@ -952,7 +972,7 @@
     "oa_version": "submitted"
   },
   {
-    "n": 45,
+    "n": 46,
     "category": "Conference Publications",
     "key": "marques2026spatial",
     "acceptance_rate": null,
@@ -973,7 +993,7 @@
     "pages": 14
   },
   {
-    "n": 46,
+    "n": 47,
     "category": "Conference Publications",
     "key": "yang2026aid",
     "acceptance_rate": null,
@@ -995,7 +1015,7 @@
     "oa_version": "submitted"
   },
   {
-    "n": 47,
+    "n": 48,
     "category": "Conference Publications",
     "key": "jiang2026cap",
     "acceptance_rate": null,
@@ -1016,7 +1036,7 @@
     "pages": 3
   },
   {
-    "n": 48,
+    "n": 49,
     "category": "Conference Publications",
     "key": "chu2026privacy",
     "acceptance_rate": null,
@@ -1038,7 +1058,7 @@
     "stopgap": true
   },
   {
-    "n": 49,
+    "n": 50,
     "category": "Conference Publications",
     "key": "hugon2026lofi",
     "acceptance_rate": null,
@@ -1054,7 +1074,7 @@
     "status": "missing"
   },
   {
-    "n": 50,
+    "n": 51,
     "category": "Conference Publications",
     "key": "shaowang2026algorithmic",
     "acceptance_rate": null,
@@ -1074,7 +1094,7 @@
     "pages": 10
   },
   {
-    "n": 51,
+    "n": 52,
     "category": "Conference Publications",
     "key": "hsu2026impact",
     "acceptance_rate": null,
@@ -1095,7 +1115,7 @@
     "pages": 3
   },
   {
-    "n": 52,
+    "n": 53,
     "category": "Conference Publications",
     "key": "gao2026governance",
     "acceptance_rate": null,
@@ -1115,7 +1135,7 @@
     "pages": 22
   },
   {
-    "n": 53,
+    "n": 54,
     "category": "Conference Publications",
     "key": "wang2026beyondpii",
     "acceptance_rate": null,
@@ -1135,7 +1155,7 @@
     "pages": 15
   },
   {
-    "n": 54,
+    "n": 55,
     "category": "Conference Publications",
     "key": "benameur2026l4s",
     "acceptance_rate": null,
@@ -1156,7 +1176,7 @@
     "pages": 14
   },
   {
-    "n": 55,
+    "n": 56,
     "category": "Conference Publications",
     "key": "li2026wifinger",
     "acceptance_rate": null,
@@ -1176,7 +1196,7 @@
     "pages": 18
   },
   {
-    "n": 56,
+    "n": 57,
     "category": "Conference Publications",
     "key": "ray2026swiftqueue",
     "acceptance_rate": null,
@@ -1196,7 +1216,7 @@
     "pages": 29
   },
   {
-    "n": 57,
+    "n": 58,
     "category": "Conference Publications",
     "key": "jiang2025jiti",
     "acceptance_rate": null,
@@ -1218,26 +1238,6 @@
     "sha256": "891e6161442074c94a9403b768e0977ae5d6399573a7b10bc20a11c39e497768",
     "pages": 24,
     "oa_version": "published"
-  },
-  {
-    "n": 58,
-    "category": "Conference Publications",
-    "key": "chu2025netssm",
-    "acceptance_rate": null,
-    "title": "NetSSM: Multi-Flow and State-Aware Network Trace Generation using State-Space Models",
-    "authors": "Andrew Chu and Xi Jiang and Shinan Liu and Arjun Nitin Bhagoji and Francesco Bronzino and Paul Schmitt and Nick Feamster",
-    "venue": "International Conference on emerging Networking EXperiments and Technologies (CoNEXT)",
-    "year": "2025",
-    "url": "https://doi.org/10.1145/3786289",
-    "doi": "10.1145/3786289",
-    "eprint": null,
-    "bibtype": "inproceedings",
-    "in_bib": true,
-    "status": "ok",
-    "source": "oa",
-    "pdf_path": "pdf/2025/chu2025netssm.pdf",
-    "sha256": "f6899a734aa80f2684623e593eb903dbc51ae56d19ce7d7dc4fc079783e9dbd4",
-    "pages": 24
   },
   {
     "n": 59,
