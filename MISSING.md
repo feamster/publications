@@ -1,4 +1,4 @@
-# Missing PDFs (5)
+# Missing PDFs (6)
 
 Papers not yet auto-resolved. To add one, drop the PDF at the listed path (named `<bibkey>.pdf`) or put a direct URL in `extra_urls.json`, then rerun `python3 tools/fetch_pubs.py fetch --proxy` (or `render`).
 
@@ -14,3 +14,7 @@ Papers not yet auto-resolved. To add one, drop the PDF at the listed path (named
     - expected path: `pdf/2026/tiwari2026discussion.pdf`
 - **[208] `holland2026pcapml`** — pcapML: Making Network Traffic Datasets Reproducible
     - expected path: `pdf/2026/holland2026pcapml.pdf`
+- **[211] `li2023optimizing`** — Optimizing Real-Time Video Experience with Data Scalable Codec
+    - expected path: `pdf/2023/li2023optimizing.pdf`
+    - bib URL: <https://doi.org/10.1145/3609395.3611108>
+    - DOI: <https://doi.org/10.1145/3609395.3611108>

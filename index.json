@@ -55,7 +55,9 @@
     "eprint": null,
     "bibtype": "article",
     "in_bib": true,
-    "status": "missing"
+    "status": "missing",
+    "source": null,
+    "pdf_path": null
   },
   {
     "n": 4,
@@ -812,7 +814,9 @@
     "eprint": null,
     "bibtype": "book",
     "in_bib": true,
-    "status": "missing"
+    "status": "missing",
+    "source": null,
+    "pdf_path": null
   },
   {
     "n": 39,
@@ -895,10 +899,13 @@
     "bibtype": "inproceedings",
     "in_bib": true,
     "status": "ok",
-    "source": "oa",
-    "pdf_path": "pdf/2025/chu2025netssm.pdf",
+    "source": "openalex-landing",
+    "source_url": "https://arxiv.org/pdf/2503.22663",
+    "landing": "https://doi.org/10.1145/3786289",
+    "pdf_path": "pdf/2026/chu2025netssm.pdf",
     "sha256": "f6899a734aa80f2684623e593eb903dbc51ae56d19ce7d7dc4fc079783e9dbd4",
-    "pages": 24
+    "pages": 24,
+    "oa_version": "submitted"
   },
   {
     "n": 43,
@@ -1071,7 +1078,9 @@
     "eprint": null,
     "bibtype": "inproceedings",
     "in_bib": true,
-    "status": "missing"
+    "status": "missing",
+    "source": null,
+    "pdf_path": null
   },
   {
     "n": 51,
@@ -2186,7 +2195,7 @@
     "key": "schmitt2020:video:sigmetrics",
     "acceptance_rate": "23",
     "title": "Inferring Streaming Video Quality from Encrypted Traffic: Practical Models and Deployment Experience",
-    "authors": "Paul Schmitt and Francesco Bronzino and Sara Ayoubi and Guilherme Martins and Renata Teixeira and Nick Feamster",
+    "authors": "Francesco Bronzino and Paul Schmitt and Sara Ayoubi and Guilherme Martins and Renata Teixeira and Nick Feamster",
     "venue": "ACM SIGMETRICS",
     "year": "2020",
     "url": "https://dl.acm.org/doi/10.1145/3366704?cid=81548029281",
@@ -4385,7 +4394,9 @@
     "eprint": null,
     "bibtype": "inproceedings",
     "in_bib": true,
-    "status": "missing"
+    "status": "missing",
+    "source": null,
+    "pdf_path": null
   },
   {
     "n": 208,
@@ -4401,10 +4412,75 @@
     "eprint": null,
     "bibtype": "inproceedings",
     "in_bib": true,
-    "status": "missing"
+    "status": "missing",
+    "source": null,
+    "pdf_path": null
   },
   {
     "n": 209,
+    "category": "Workshop Publications",
+    "key": "pereira2025verification",
+    "acceptance_rate": null,
+    "title": "Position Paper: A Case for Machine-Checked Verification of Circumvention Systems",
+    "authors": "Pereira, Vitor and Irfan, Ahmed and Yegneswaran, Vinod and Feamster, Nick and Mittal, Prateek and Shmatikov, Vitaly",
+    "venue": "Free and Open Communications on the Internet (FOCI)",
+    "year": "2025",
+    "url": "https://www.petsymposium.org/foci/2025/foci-2025-0013.php",
+    "doi": null,
+    "eprint": null,
+    "bibtype": "inproceedings",
+    "in_bib": true,
+    "status": "ok",
+    "source": "biburl",
+    "source_url": "https://petsymposium.org/foci/2025/foci-2025-0013.pdf",
+    "pdf_path": "pdf/2025/pereira2025verification.pdf",
+    "sha256": "3441031edd0125530f125926b9ca206f985f5782940af7794566e99f58825329",
+    "pages": 5,
+    "oa_version": "published"
+  },
+  {
+    "n": 210,
+    "category": "Workshop Publications",
+    "key": "lorimer2024traffic",
+    "acceptance_rate": null,
+    "title": "Extended Abstract: Traffic Splitting for Pluggable Transports",
+    "authors": "Lorimer, Anna Harbluk and Jansen, Rob and Feamster, Nick",
+    "venue": "Free and Open Communications on the Internet (FOCI)",
+    "year": "2024",
+    "url": "https://www.petsymposium.org/foci/2024/foci-2024-0004.php",
+    "doi": null,
+    "eprint": null,
+    "bibtype": "inproceedings",
+    "in_bib": true,
+    "status": "ok",
+    "source": "biburl",
+    "source_url": "https://petsymposium.org/foci/2024/foci-2024-0004.pdf",
+    "pdf_path": "pdf/2024/lorimer2024traffic.pdf",
+    "sha256": "3735e4dd31420a6e5ab630c06496d325d83eaefb1934df47eeb45622e86000f5",
+    "pages": 3,
+    "oa_version": "published"
+  },
+  {
+    "n": 211,
+    "category": "Workshop Publications",
+    "key": "li2023optimizing",
+    "acceptance_rate": null,
+    "title": "Optimizing Real-Time Video Experience with Data Scalable Codec",
+    "authors": "Li, Hanchen and Cheng, Yihua and Zhang, Ziyi and Zhang, Qizheng and Arapin, Anton and Feamster, Nick and Mazumdar, Amrita",
+    "venue": "ACM SIGCOMM Workshop on Emerging Multimedia Systems (EMS)",
+    "year": "2023",
+    "url": "https://doi.org/10.1145/3609395.3611108",
+    "doi": "10.1145/3609395.3611108",
+    "eprint": null,
+    "bibtype": "inproceedings",
+    "in_bib": true,
+    "status": "missing",
+    "source": null,
+    "landing": "https://doi.org/10.1145/3609395.3611108",
+    "pdf_path": null
+  },
+  {
+    "n": 212,
     "category": "Workshop Publications",
     "key": "hounsel2021designing",
     "acceptance_rate": "31",
@@ -4425,7 +4501,7 @@
     "pages": 8
   },
   {
-    "n": 210,
+    "n": 213,
     "category": "Workshop Publications",
     "key": "macmillan2021beyond",
     "acceptance_rate": null,
@@ -4446,7 +4522,7 @@
     "pages": 3
   },
   {
-    "n": 211,
+    "n": 214,
     "category": "Workshop Publications",
     "key": "hounsel2021encryption",
     "acceptance_rate": null,
@@ -4470,7 +4546,7 @@
     "oa_version": "published"
   },
   {
-    "n": 212,
+    "n": 215,
     "category": "Workshop Publications",
     "key": "nisenoff2021:ndss",
     "acceptance_rate": null,
@@ -4491,7 +4567,7 @@
     "pages": 8
   },
   {
-    "n": 213,
+    "n": 216,
     "category": "Workshop Publications",
     "key": "hounsel2020identifying",
     "acceptance_rate": null,
@@ -4515,7 +4591,7 @@
     "oa_version": "published"
   },
   {
-    "n": 214,
+    "n": 217,
     "category": "Workshop Publications",
     "key": "datta2019:spine:foci",
     "acceptance_rate": null,
@@ -4536,7 +4612,7 @@
     "pages": 7
   },
   {
-    "n": 215,
+    "n": 218,
     "category": "Workshop Publications",
     "key": "hounsel2019:doh:anrw",
     "acceptance_rate": null,
@@ -4560,7 +4636,7 @@
     "oa_version": "published"
   },
   {
-    "n": 216,
+    "n": 219,
     "category": "Workshop Publications",
     "key": "hounsel2018:cs:foci",
     "acceptance_rate": null,
@@ -4583,7 +4659,7 @@
     "oa_version": "published"
   },
   {
-    "n": 217,
+    "n": 220,
     "category": "Workshop Publications",
     "key": "datta2018:iot",
     "acceptance_rate": null,
@@ -4604,7 +4680,7 @@
     "pages": 6
   },
   {
-    "n": 218,
+    "n": 221,
     "category": "Workshop Publications",
     "key": "acar2018:iot",
     "acceptance_rate": null,
@@ -4625,7 +4701,7 @@
     "pages": 7
   },
   {
-    "n": 219,
+    "n": 222,
     "category": "Workshop Publications",
     "key": "hu2018:ixp",
     "acceptance_rate": null,
@@ -4646,7 +4722,7 @@
     "pages": 7
   },
   {
-    "n": 220,
+    "n": 223,
     "category": "Workshop Publications",
     "key": "doshi2018:iot",
     "acceptance_rate": null,
@@ -4670,7 +4746,7 @@
     "oa_version": "published"
   },
   {
-    "n": 221,
+    "n": 224,
     "category": "Workshop Publications",
     "key": "wood2017:ccs",
     "acceptance_rate": null,
@@ -4694,7 +4770,7 @@
     "oa_version": "published"
   },
   {
-    "n": 222,
+    "n": 225,
     "category": "Workshop Publications",
     "key": "apthorpe2017closing",
     "acceptance_rate": null,
@@ -4718,7 +4794,7 @@
     "oa_version": "published"
   },
   {
-    "n": 223,
+    "n": 226,
     "category": "Workshop Publications",
     "key": "apthorpe2016:smart:dat",
     "acceptance_rate": null,
@@ -4741,7 +4817,7 @@
     "pages": 6
   },
   {
-    "n": 224,
+    "n": 227,
     "category": "Workshop Publications",
     "key": "gupta2016:sonata:hotnets",
     "acceptance_rate": "27",
@@ -4762,7 +4838,7 @@
     "pages": 7
   },
   {
-    "n": 225,
+    "n": 228,
     "category": "Workshop Publications",
     "key": "awan2015:wnm",
     "acceptance_rate": null,
@@ -4785,7 +4861,7 @@
     "pages": 8
   },
   {
-    "n": 226,
+    "n": 229,
     "category": "Workshop Publications",
     "key": "schinkler2014:hotnets",
     "acceptance_rate": null,
@@ -4806,7 +4882,7 @@
     "pages": 7
   },
   {
-    "n": 227,
+    "n": 230,
     "category": "Workshop Publications",
     "key": "donovan2014:hotnets",
     "acceptance_rate": null,
@@ -4827,7 +4903,7 @@
     "pages": 7
   },
   {
-    "n": 228,
+    "n": 231,
     "category": "Workshop Publications",
     "key": "jones2014:foci",
     "acceptance_rate": null,
@@ -4848,7 +4924,7 @@
     "pages": 7
   },
   {
-    "n": 229,
+    "n": 232,
     "category": "Workshop Publications",
     "key": "feamster2013:isoc-latency",
     "acceptance_rate": null,
@@ -4869,7 +4945,7 @@
     "pages": 2
   },
   {
-    "n": 230,
+    "n": 233,
     "category": "Workshop Publications",
     "key": "chetty2013:isoc-latency",
     "acceptance_rate": null,
@@ -4890,7 +4966,7 @@
     "pages": 2
   },
   {
-    "n": 231,
+    "n": 234,
     "category": "Workshop Publications",
     "key": "anwer2013:slick",
     "acceptance_rate": "23",
@@ -4911,7 +4987,7 @@
     "pages": 2
   },
   {
-    "n": 232,
+    "n": 235,
     "category": "Workshop Publications",
     "key": "feamster2013:sdx",
     "acceptance_rate": "23",
@@ -4932,7 +5008,7 @@
     "pages": 12
   },
   {
-    "n": 233,
+    "n": 236,
     "category": "Workshop Publications",
     "key": "voellmy2012:procera",
     "acceptance_rate": null,
@@ -4953,7 +5029,7 @@
     "pages": 6
   },
   {
-    "n": 234,
+    "n": 237,
     "category": "Workshop Publications",
     "key": "martin2012:prio",
     "acceptance_rate": null,
@@ -4974,7 +5050,7 @@
     "pages": 5
   },
   {
-    "n": 235,
+    "n": 238,
     "category": "Workshop Publications",
     "key": "Sundaresan2011:labels",
     "acceptance_rate": null,
@@ -4995,7 +5071,7 @@
     "pages": 6
   },
   {
-    "n": 236,
+    "n": 239,
     "category": "Workshop Publications",
     "key": "Feamster2011:neted-workshop",
     "acceptance_rate": null,
@@ -5016,7 +5092,7 @@
     "pages": 6
   },
   {
-    "n": 237,
+    "n": 240,
     "category": "Workshop Publications",
     "key": "Mundada2011:silverline",
     "acceptance_rate": null,
@@ -5037,7 +5113,7 @@
     "pages": 13
   },
   {
-    "n": 238,
+    "n": 241,
     "category": "Workshop Publications",
     "key": "Anwer2010:visa",
     "acceptance_rate": null,
@@ -5058,7 +5134,7 @@
     "pages": 8
   },
   {
-    "n": 239,
+    "n": 242,
     "category": "Workshop Publications",
     "key": "Feamster2010:homenets",
     "acceptance_rate": null,
@@ -5079,7 +5155,7 @@
     "pages": 6
   },
   {
-    "n": 240,
+    "n": 243,
     "category": "Workshop Publications",
     "key": "Calvert2010:homenets",
     "acceptance_rate": null,
@@ -5100,7 +5176,7 @@
     "pages": 6
   },
   {
-    "n": 241,
+    "n": 244,
     "category": "Workshop Publications",
     "key": "Anwer2009:visa",
     "acceptance_rate": null,
@@ -5121,7 +5197,7 @@
     "pages": 8
   },
   {
-    "n": 242,
+    "n": 245,
     "category": "Workshop Publications",
     "key": "Nayak2009:resonance",
     "acceptance_rate": null,
@@ -5142,7 +5218,7 @@
     "pages": 8
   },
   {
-    "n": 243,
+    "n": 246,
     "category": "Workshop Publications",
     "key": "Bhatia2008:roads",
     "acceptance_rate": null,
@@ -5163,7 +5239,7 @@
     "pages": 6
   },
   {
-    "n": 244,
+    "n": 247,
     "category": "Workshop Publications",
     "key": "Valancius2008:mint",
     "acceptance_rate": null,
@@ -5184,7 +5260,7 @@
     "pages": 6
   },
   {
-    "n": 245,
+    "n": 248,
     "category": "Workshop Publications",
     "key": "Tariq2008:nano",
     "acceptance_rate": "20",
@@ -5205,7 +5281,7 @@
     "pages": 84
   },
   {
-    "n": 246,
+    "n": 249,
     "category": "Workshop Publications",
     "key": "Yardi2008:wosn",
     "acceptance_rate": null,
@@ -5226,7 +5302,7 @@
     "pages": 5
   },
   {
-    "n": 247,
+    "n": 250,
     "category": "Workshop Publications",
     "key": "Ramachandran2008:wosn",
     "acceptance_rate": null,
@@ -5247,7 +5323,7 @@
     "pages": 6
   },
   {
-    "n": 248,
+    "n": 251,
     "category": "Workshop Publications",
     "key": "Motiwala2007:splicing",
     "acceptance_rate": "18",
@@ -5268,7 +5344,7 @@
     "pages": 7
   },
   {
-    "n": 249,
+    "n": 252,
     "category": "Workshop Publications",
     "key": "Andersen2006:aip",
     "acceptance_rate": "18",
@@ -5289,7 +5365,7 @@
     "pages": 7
   },
   {
-    "n": 250,
+    "n": 253,
     "category": "Workshop Publications",
     "key": "Ramachandran2007:bitstore",
     "acceptance_rate": null,
@@ -5310,7 +5386,7 @@
     "pages": 7
   },
   {
-    "n": 251,
+    "n": 254,
     "category": "Workshop Publications",
     "key": "Ramachandran2006:recon",
     "acceptance_rate": null,
@@ -5332,7 +5408,7 @@
     "pages": 6
   },
   {
-    "n": 252,
+    "n": 255,
     "category": "Workshop Publications",
     "key": "Ramachandran2006:dnsbl",
     "acceptance_rate": null,
@@ -5353,7 +5429,7 @@
     "pages": 2
   },
   {
-    "n": 253,
+    "n": 256,
     "category": "Workshop Publications",
     "key": "Feamster2004e",
     "acceptance_rate": null,
@@ -5374,7 +5450,7 @@
     "pages": 6
   },
   {
-    "n": 254,
+    "n": 257,
     "category": "Workshop Publications",
     "key": "Feamster:fdna2004",
     "acceptance_rate": null,
@@ -5395,7 +5471,7 @@
     "pages": 8
   },
   {
-    "n": 255,
+    "n": 258,
     "category": "Workshop Publications",
     "key": "Feamster2004d",
     "acceptance_rate": null,
@@ -5416,7 +5492,7 @@
     "pages": 11
   },
   {
-    "n": 256,
+    "n": 259,
     "category": "Workshop Publications",
     "key": "Feamster2003h",
     "acceptance_rate": null,
@@ -5437,7 +5513,7 @@
     "pages": 16
   },
   {
-    "n": 257,
+    "n": 260,
     "category": "Workshop Publications",
     "key": "Feamster2003f",
     "acceptance_rate": null,
@@ -5458,7 +5534,7 @@
     "pages": 6
   },
   {
-    "n": 258,
+    "n": 261,
     "category": "Workshop Publications",
     "key": "Feamster2003b",
     "acceptance_rate": null,
@@ -5479,7 +5555,7 @@
     "pages": 12
   },
   {
-    "n": 259,
+    "n": 262,
     "category": "Workshop Publications",
     "key": "Andersen02",
     "acceptance_rate": "42",
@@ -5500,7 +5576,7 @@
     "pages": 6
   },
   {
-    "n": 260,
+    "n": 263,
     "category": "Workshop Publications",
     "key": "Feamster02-pv",
     "acceptance_rate": null,
@@ -5522,7 +5598,7 @@
     "pages": 11
   },
   {
-    "n": 261,
+    "n": 264,
     "category": "Workshop Publications",
     "key": "Feamster01",
     "acceptance_rate": null,
@@ -5542,5 +5618,28 @@
     "pdf_path": "pdf/2001/Feamster01.pdf",
     "sha256": "883cd84ec1ede6aaba3d79797909767dc50e2743b7a9dd2c8cb65da11b7a96c5",
     "pages": 10
+  },
+  {
+    "n": 265,
+    "category": "Internet Standards Documents",
+    "key": "hall2023rfc9505",
+    "acceptance_rate": null,
+    "title": "A Survey of Worldwide Censorship Techniques",
+    "authors": "Hall, Joseph Lorenzo and Aaron, Michael D. and Andersdotter, Amelia and Jones, Ben and Feamster, Nick and Knodel, Mallory",
+    "venue": "Internet Research Task Force (IRTF)",
+    "year": "2023",
+    "url": "https://www.rfc-editor.org/info/rfc9505",
+    "doi": "10.17487/RFC9505",
+    "eprint": null,
+    "bibtype": "techreport",
+    "in_bib": true,
+    "status": "ok",
+    "source": "biburl",
+    "source_url": "https://www.rfc-editor.org/rfc/rfc9505.pdf",
+    "landing": "https://doi.org/10.17487/rfc9505",
+    "pdf_path": "pdf/2023/hall2023rfc9505.pdf",
+    "sha256": "80712a3531bbf76a006c63dd32bc7440c43b12a300b141a09d78eae148351a0d",
+    "pages": 34,
+    "oa_version": "published"
   }
 ]
